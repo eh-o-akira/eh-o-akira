@@ -1,4 +1,4 @@
-# Oi, eu sou o Enzo (Akira) 👋
+# Oi, eu sou o Enzo Akira 👋
 
 Estudante de Análise e Desenvolvimento de Sistemas na UNAMA e técnico em Informática, em Belém (PA).
 
