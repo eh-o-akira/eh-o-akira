@@ -1,16 +1,13 @@
-## Hi there 👋
+# Oi, eu sou o Enzo (Akira) 👋
 
-<!--
-**eh-o-akira/eh-o-akira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na UNAMA e técnico em Informática, em Belém (PA).
 
-Here are some ideas to get you started:
+**Tecnologias:** HTML, CSS, JavaScript, Python, Java, MySQL
+**Ferramentas:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- **Centavo**: aplicação de finanças em Vue
+- **Receitas BGE**: site de receitas paraenses
+- **Buffet Ver-o-Sabor**: protótipo de site
+
+📫 enzovida.dev@gmail.com
